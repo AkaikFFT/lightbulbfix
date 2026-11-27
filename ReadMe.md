@@ -25,7 +25,7 @@ Based on the original [LightBulb](https://github.com/Tyrrrz/LightBulb) project u
 Использование данного форка не предполагает перед вами поддержку действия Украинского правительства так же как использование исходного кода. 
 Я, как сторонник open-source проектов отвергаю подобные заявления от креаторов, где "Пользование софтом с открытым кодом предполагает осуждение действия Российской Федерации и поддержки другой стороны в этом конфликте."
 -----------------------------------
-========================================================================
+
 The use of this fork does not imply your support for the actions of the Ukrainian government, any more than the use of the original source code does. 
 As someone involved in open-source projects, I reject such assertions by creators—specifically the claim that "using open-source software entails condemning the actions of the Russian Federation and supporting the other side in this conflict."
 ============================================================================
